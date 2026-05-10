@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AJ Prestige Photobooth</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo-aj-prestige.png" />
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="logo-wrap">
+      <img src="images/logo-aj-prestige.png" alt="AJ Prestige Photobooth" class="logo-img" />
+      <div class="logo-text">
+        <span class="logo-main">AJ Prestige</span>
+        <span class="logo-sub">Photobooth</span>
+      </div>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#formules">Formules</a></li>
+      <li><a href="#options">Options</a></li>
+      <li><a href="#etapes">Comment ça marche</a></li>
+      <li><a href="#reservation" class="btn-nav">Réserver</a></li>
+    </ul>
+    <div class="burger" id="burger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="hero-content glass-hero">
+    <img src="images/logo-aj-prestige.png" alt="AJ Prestige Photobooth" class="hero-logo" />
+    <p class="hero-sub">Une expérience photo unique & élégante</p>
+    <h1>Photobooth haut de gamme pour vos événements</h1>
+    <p class="hero-desc">
+      Mariages, anniversaires, événements privés & entreprises.<br />
+      Des souvenirs inoubliables dans une ambiance prestige.
+    </p>
+    <a href="#reservation" class="btn-gold">Réservez maintenant</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-container">
+    <div class="stat-card">
+      <i class="fas fa-heart"></i>
+      <h3>98%</h3>
+      <p>Clients satisfaits</p>
+    </div>
+    <div class="stat-card">
+      <i class="fas fa-star"></i>
+      <h3>5 ★</h3>
+      <p>Note moyenne</p>
+    </div>
+    <div class="stat-card">
+      <i class="fas fa-camera-retro"></i>
+      <h3>+100</h3>
+      <p>Événements couverts</p>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULES -->
+<section class="formules" id="formules">
+  <div class="section-container">
+    <h2 class="section-title">Nos <span>Formules</span></h2>
+    <p class="section-sub">Choisissez la formule qui correspond à votre événement</p>
+    <div class="cards">
+      <!-- CLASSIC -->
+      <div class="card">
+        <div class="card-header">
+          <h3>Formule Classic</h3>
+          <div class="price-sub">À partir de</div>
+          <div class="price">300€</div>
+        </div>
+        <ul>
+          <li><i class="fas fa-check"></i> 3h de prestation</li>
+          <li><i class="fas fa-check"></i> Photos illimitées</li>
+          <li><i class="fas fa-check"></i> Impression instantanée (limité à 100 photos max)</li>
+          <li><i class="fas fa-check"></i> Accessoires</li>
+          <li><i class="fas fa-check"></i> Cadres avec personnalisation classique disponibles avant l’événement</li>
+        </ul>
+        <a href="#reservation" class="btn-card">Choisir la Classic</a>
+      </div>
+
+      <!-- PRESTIGE -->
+      <div class="card card-featured">
+        <div class="badge">Formule Prestige</div>
+        <div class="card-header">
+          <h3>Formule Prestige</h3>
+          <div class="price-sub">À partir de</div>
+          <div class="price">450€</div>
+          <p class="price-note">Le tarif peut augmenter en fonction des options et des prestations choisies.</p>
+        </div>
+        <ul>
+          <li><i class="fas fa-check"></i> 5h de prestation</li>
+          <li><i class="fas fa-check"></i> Impressions illimitées</li>
+          <li><i class="fas fa-check"></i> Cadres premium créés par notre designer</li>
+          <li><i class="fas fa-check"></i> Cadres personnalisés disponibles avant l’événement</li>
+          <li><i class="fas fa-check"></i> Accessoires premium</li>
+        </ul>
+        <a href="#reservation" class="btn-card btn-card-gold">Choisir la Prestige</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONS -->
+<section class="options" id="options">
+  <div class="section-container">
+    <h2 class="section-title">Options & <span>Personnalisations</span></h2>
+    <p class="section-sub">
+      Affinez votre expérience avec nos options sur‑mesure
+    </p>
+    <div class="options-grid">
+      <div class="option-item">
+        <i class="fas fa-clock"></i>
+        <p>Heure supplémentaire</p>
+      </div>
+      <div class="option-item">
+        <i class="fas fa-pen-nib"></i>
+        <p>Personnalisation complète des cadres</p>
+      </div>
+      <div class="option-item">
+        <i class="fas fa-images"></i>
+        <p>Décor fond premium</p>
+      </div>
+      <div class="option-item">
+        <i class="fas fa-share-alt"></i>
+        <p>Partage instantané</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ETAPES -->
+<section class="etapes" id="etapes">
+  <div class="section-container">
+    <h2 class="section-title">Comment ça <span>marche</span></h2>
+    <div class="etapes-grid">
+      <div class="etape">
+        <div class="etape-num">1</div>
+        <h4>Contactez-nous</h4>
+        <p>Remplissez le formulaire avec votre date, le lieu et le type d’événement.</p>
+      </div>
+      <div class="etape">
+        <div class="etape-num">2</div>
+        <h4>On personnalise</h4>
+        <p>Nous définissons ensemble la formule, les options et le style des cadres.</p>
+      </div>
+      <div class="etape">
+        <div class="etape-num">3</div>
+        <h4>Le jour J</h4>
+        <p>Installation du photobooth et accompagnement de vos invités.</p>
+      </div>
+      <div class="etape">
+        <div class="etape-num">4</div>
+        <h4>Souvenirs</h4>
+        <p>Vos photos sont imprimées et disponibles en galerie numérique.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation" id="reservation">
+  <div class="section-container">
+    <h2 class="section-title">Réservez <span>votre date</span></h2>
+    <p class="section-sub">Expliquez-nous votre projet, nous vous répondons sous 24h.</p>
+    <form action="https://formspree.io/f/mykobbdr" method="POST" class="form">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nom complet *</label>
+          <input type="text" name="nom" placeholder="Votre nom" required />
+        </div>
+        <div class="form-group">
+          <label>Email *</label>
+          <input type="email" name="email" placeholder="votre@email.com" required />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Téléphone</label>
+          <input type="tel" name="telephone" placeholder="06 00 00 00 00" />
+        </div>
+        <div class="form-group">
+          <label>Date de l'événement *</label>
+          <input type="date" name="date" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Type d'événement *</label>
+        <select name="evenement" required>
+          <option value="">Choisissez...</option>
+          <option>Mariage</option>
+          <option>Anniversaire</option>
+          <option>Événement privé</option>
+          <option>Soirée d'entreprise</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Formule souhaitée</label>
+        <select name="formule">
+          <option value="">Choisissez...</option>
+          <option>Classic - à partir de 300€</option>
+          <option>Prestige - à partir de 450€ (tarif variable selon prestations)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea name="message" rows="4" placeholder="Parlez-nous de votre événement, du lieu, du nombre d’invités, des options souhaitées…"></textarea>
+      </div>
+      <button type="submit" class="btn-gold btn-submit">
+        Envoyer ma demande <i class="fas fa-paper-plane"></i>
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="images/logo-aj-prestige.png" alt="AJ Prestige Photobooth" class="footer-logo-img" />
+      <div class="footer-logo-text">
+        AJ <span>Prestige</span> Photobooth
+      </div>
+    </div>
+    <p>Une expérience photo unique & élégante pour chaque moment précieux.</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/ajprestigephotobooth" target="_blank" aria-label="Instagram AJ Prestige Photobooth">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    <p class="footer-email">
+      <i class="fas fa-envelope"></i> AJprestigePhotobooth@protonmail.com
+    </p>
+    <p class="copyright">© 2025 AJ Prestige Photobooth — Tous droits réservés</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
